@@ -40,7 +40,7 @@ function Support() {
       <section id="volunteer">
         <h1>Volunteer</h1>
         <p>Prospective volunteers should download and fill out the forms below.</p>
-        <a href="./files/NewVolunteer.docx"
+        <a href="./files/NewVol.docx"
         >New Volunteer Form<img
             src="./download.png"
             alt="download"
@@ -50,7 +50,7 @@ function Support() {
             src="./download.png"
             alt="download"
           /></a>
-        <a href="./files/VolunteerInfo.docx"
+        <a href="./files/VolInfo.docx"
         >Volunteer Information<img
             src="./download.png"
             alt="download"
